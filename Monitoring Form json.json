@@ -1,0 +1,1708 @@
+{
+  "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+  "formId": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202",
+  "companyId": "702baffb-b900-4297-b1a3-a704c8fbed84",
+  "name": "Monitoring Form",
+  "schema": {
+    "title": "Monitoring Form",
+    "type": "object",
+    "description": "form",
+    "properties": {
+      "t": {
+        "title": "Tower ID",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "Tower ID",
+        "columnKey": "t",
+        "accessMatrix": {
+          "mandatory": true,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "p": {
+        "title": "Project Name",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "Project Name",
+        "columnKey": "p",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "s": {
+        "title": "State",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "State",
+        "columnKey": "c",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "c": {
+        "title": "Circle",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "Circle",
+        "columnKey": "ci",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "d": {
+        "title": "District",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "District Name",
+        "columnKey": "d",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "v": {
+        "title": "Village Code",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "Village Code",
+        "columnKey": "v",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "vi": {
+        "title": "Village",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "Village Name",
+        "columnKey": "vi",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "pl": {
+        "title": "Planned Tower Height",
+        "type": "number",
+        "description": "number",
+        "columnName": "Tower Expected Height",
+        "columnKey": "tow",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "pla": {
+        "title": "Planned Start Date",
+        "type": "number",
+        "description": "timestamp",
+        "columnName": "Planned Start Date",
+        "columnKey": "pl",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "plan": {
+        "title": "Planned End Date",
+        "type": "number",
+        "description": "timestamp",
+        "columnName": "Planned End Date",
+        "columnKey": "pla",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "l": {
+        "title": "Latitude",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "Latitude",
+        "columnKey": "l",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "lo": {
+        "title": "Longitude",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "Longitude",
+        "columnKey": "lo",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "plann": {
+        "title": "Planned Foundation Start Date",
+        "type": "number",
+        "description": "timestamp",
+        "columnName": "Planned Foundation Start Date",
+        "columnKey": "plan",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "planne": {
+        "title": "Planned Foundation End Date",
+        "type": "number",
+        "description": "timestamp",
+        "columnName": "Planned Foundation End Date",
+        "columnKey": "plann",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "planned": {
+        "title": "Planned Erection Start Date",
+        "type": "number",
+        "description": "timestamp",
+        "columnName": "Planned Erection Start Date",
+        "columnKey": "planne",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "plannede": {
+        "title": "Planned Erection End Date",
+        "type": "number",
+        "description": "timestamp",
+        "columnName": "Planned Erection End Date",
+        "columnKey": "planned",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "plannedeq": {
+        "title": "Planned Equipments Installation Start Date",
+        "type": "number",
+        "description": "timestamp",
+        "columnName": "Planned Equipments Installation Start Date",
+        "columnKey": "plannede",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "plannedequ": {
+        "title": "Planned Equipments Installation End Date",
+        "type": "number",
+        "description": "timestamp",
+        "columnName": "Planned Equipments Installation End Date",
+        "columnKey": "plannedeq",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "plannedc": {
+        "title": "Planned Commissioning Date",
+        "type": "number",
+        "description": "timestamp",
+        "columnName": "Planned Comminissioning Date",
+        "columnKey": "plannedc",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "VISIBLE"
+        }
+      },
+      "to": {
+        "title": "Tower Range Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "VISIBLE",
+          "answer": "Allowed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Allowed": {},
+          "Not Allow": {}
+        },
+        "enum": [
+          "Allowed",
+          "Not Allow"
+        ]
+      },
+      "dis": {
+        "title": "District SPOC Name",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "BSNL Official Name",
+        "columnKey": "b",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "dist": {
+        "title": "District SPOC Email ID",
+        "type": "string",
+        "description": "textfield",
+        "columnName": "BSNL Official Designation",
+        "columnKey": "bs",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "bsn": {
+        "title": "District SPOC Mobile Number",
+        "type": "string",
+        "description": "phone",
+        "columnName": "BSNL Official Mobile Number",
+        "columnKey": "bsn",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "ci": {
+        "title": "Civil Work",
+        "type": "string",
+        "description": "label",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        }
+      },
+      "st": {
+        "title": "Status of Civil Work",
+        "type": "string",
+        "description": "string_list",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "if (this.st ==undefined) {'Plinth Not Constructed';}else{this.st;}"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Plinth Not Constructed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Plinth Constructed": {},
+          "Plinth Not Constructed": {}
+        },
+        "enum": [
+          "Plinth Constructed",
+          "Plinth Not Constructed"
+        ]
+      },
+      "tow": {
+        "title": "Tower Erection",
+        "type": "string",
+        "description": "label",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        }
+      },
+      "tower": {
+        "title": "Tower Construction Progress in %",
+        "type": "number",
+        "description": "number",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        }
+      },
+      "towe": {
+        "title": "Actual Tower Constructed Height",
+        "type": "number",
+        "description": "number",
+        "hint": "Height in meters",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "if(this.pl!=undefined && this.tower!=undefined){Math.ceil((this.pl*Number(this.tower))/100)}",
+              "optionFilterForMultipleKeys": false
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        }
+      },
+      "sta": {
+        "title": "Status of Tower Construction Completion",
+        "type": "string",
+        "description": "string_list",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "percentage = Number(this.tower);if (this.tower != undefined && percentage == 0) {'Not Started';} else if (this.tower != undefined && percentage == 100) {'Completed';} else if (this.tower != undefined && percentage > 0) {'In Progress';} else {'Not Started';}"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Completed": {},
+          "In Progress": {},
+          "Not Started": {}
+        },
+        "enum": [
+          "In Progress",
+          "Completed",
+          "Not Started"
+        ]
+      },
+      "e": {
+        "title": "Equipments Installation",
+        "type": "string",
+        "description": "label",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        }
+      },
+      "a": {
+        "title": "Antenna for eNodeB Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "aia": {
+        "title": "AI result of Antenna for eNodeB Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "back": {
+        "title": "Backhaul Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "aiback": {
+        "title": "AI result of Backhaul Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "bat": {
+        "title": "Battery Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "aibat": {
+        "title": "AI result of Battery Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "el": {
+        "title": "Electrical Power Connection Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "aiel": {
+        "title": "AI result of Electrical Power Connection Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "en": {
+        "title": "Engine Alternator Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "aien": {
+        "title": "AI result of Engine Alternator Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "eno": {
+        "title": "eNodeB Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "aieno": {
+        "title": "AI result of eNodeB Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "r": {
+        "title": "Renewable Energy Source  Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "air": {
+        "title": "AI result of Renewable Energy Source  Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "sm": {
+        "title": "SMPS Power Plant Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "aism": {
+        "title": "AI result of ASMPS Power Plant Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Installed"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Not Installed": {},
+          "Installed": {}
+        },
+        "enum": [
+          "Installed",
+          "Not Installed"
+        ]
+      },
+      "eq": {
+        "title": "Equipments Installation Status",
+        "type": "string",
+        "description": "string_list",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "if ((this.aia =='Installed' && this.aiback =='Installed' && this.aibat =='Installed' && this.aieno =='Installed' && this.aism =='Installed') && (this.aiel =='Installed'|| this.aien =='Installed'|| this.air =='Installed' )) {'Completed';} else if ((this.aia =='Installed' || this.aiback =='Installed' || this.aibat =='Installed' || this.aieno =='Installed' || this.aism =='Installed' || this.aiel =='Installed'|| this.aien =='Installed'|| this.air =='Installed' )) {'In Progress';} else {'Not Started';}"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Completed": {},
+          "In Progress": {},
+          "Not Started": {}
+        },
+        "enum": [
+          "In Progress",
+          "Completed",
+          "Not Started"
+        ]
+      },
+      "towerc": {
+        "title": "Status of Tower Full Completion",
+        "type": "string",
+        "description": "string_list",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "if (this.st != undefined && this.sta  != undefined && this.eq != undefined && this.st == 'Plinth Constructed' && this.sta  == 'Completed' && this.eq == 'Completed') {'Completed';} else {'Not Completed';}"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Completed": {},
+          "Not Completed": {}
+        },
+        "enum": [
+          "Completed",
+          "Not Completed"
+        ]
+      },
+      "an": {
+        "title": "Antenna for eNodeB Delivery Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Received"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Received": {},
+          "Not Received": {}
+        },
+        "enum": [
+          "Received",
+          "Not Received"
+        ]
+      },
+      "b": {
+        "title": "Backhaul Delivery Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Received"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Received": {},
+          "Not Received": {}
+        },
+        "enum": [
+          "Received",
+          "Not Received"
+        ]
+      },
+      "ba": {
+        "title": "Battery Delivery Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Received"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Received": {},
+          "Not Received": {}
+        },
+        "enum": [
+          "Received",
+          "Not Received"
+        ]
+      },
+      "elp": {
+        "title": "Electrical Power Material Delivery Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Received"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Received": {},
+          "Not Received": {}
+        },
+        "enum": [
+          "Received",
+          "Not Received"
+        ]
+      },
+      "ens": {
+        "title": "Engine Alternator Delivery Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Received"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Received": {},
+          "Not Received": {}
+        },
+        "enum": [
+          "Received",
+          "Not Received"
+        ]
+      },
+      "enos": {
+        "title": "eNodeB Delivery Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Received"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Received": {},
+          "Not Received": {}
+        },
+        "enum": [
+          "Received",
+          "Not Received"
+        ]
+      },
+      "rms": {
+        "title": "Renewable Energy Material Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Received"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Received": {},
+          "Not Received": {}
+        },
+        "enum": [
+          "Received",
+          "Not Received"
+        ]
+      },
+      "smpp": {
+        "title": "SMPS Power Plant Material Delivery Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE",
+          "answer": "Not Received"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Received": {},
+          "Not Received": {}
+        },
+        "enum": [
+          "Received",
+          "Not Received"
+        ]
+      },
+      "civ": {
+        "title": "Civil Work Completed On",
+        "type": "number",
+        "description": "timestamp",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "towere": {
+        "title": "Tower Erection Completed On",
+        "type": "number",
+        "description": "timestamp",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "equ": {
+        "title": "Equipments Installation Completed On",
+        "type": "number",
+        "description": "timestamp",
+        "dateOnly": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "INVISIBLE"
+        }
+      },
+      "m": {
+        "title": "Monitoring Initiated On",
+        "type": "number",
+        "description": "timestamp",
+        "dateOnly": true,
+        "systemTime": true,
+        "format": "dd-MM-yyyy",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": true,
+          "visibility": "VISIBLE"
+        }
+      },
+      "si": {
+        "title": "Site on Air",
+        "type": "string",
+        "description": "string_list",
+        "layout": "radio",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "if (this.si ==undefined) {'No';}else{this.si;}"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Yes": {},
+          "No": {}
+        },
+        "enum": [
+          "Yes",
+          "No"
+        ]
+      },
+      "ac": {
+        "title": "Actual Site On Air",
+        "type": "string",
+        "description": "string_list",
+        "layout": "radio",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Yes": {},
+          "No": {}
+        },
+        "enum": [
+          "Yes",
+          "No"
+        ]
+      },
+      "land": {
+        "title": "Land Acquired for Tower?",
+        "type": "string",
+        "description": "string_list",
+        "layout": "radio",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "if (this.land ==undefined) {'Data Awaited';}else{this.land;}"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        },
+        "enum": [
+          "Yes",
+          "No",
+          "Data Awaited"
+        ]
+      },
+      "lantype": {
+        "title": "Type of Acquired Land",
+        "type": "string",
+        "description": "string_list",
+        "layout": "radio",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "if (this.lantype ==undefined) {'Data Awaited';}else{this.lantype;}"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        },
+        "enum": [
+          "Private",
+          "Revenue",
+          "Forest",
+          "Data Awaited"
+        ]
+      },
+      "source": {
+        "title": "Is Land Rented?",
+        "type": "string",
+        "description": "textfield",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "if (this.source ==undefined) {'Data Awaited';}else{this.source;}"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        }
+      },
+      "datastatus": {
+        "title": "Data Status",
+        "type": "string",
+        "description": "string_list",
+        "predicates": [
+          {
+            "action": "CALC",
+            "actionConfig": {
+              "formula": "function check(civil, tower, equipment){if((civil == 'Plinth Constructed' && tower == 'Completed' && equipment == 'Completed')    || (civil == 'Plinth Constructed' && tower == 'Not Started' && equipment == 'Not Started')    || (civil == 'Plinth Constructed' && tower == 'In Progress' && equipment == 'Not Started')    || (civil == 'Plinth Constructed' && tower == 'Completed' && equipment == 'Not Started')    || (civil == 'Plinth Constructed' && tower == 'Completed' && equipment == 'In Progress')    || (civil == 'Plinth Not Constructed' && tower == 'Not Started' && equipment == 'Not Started')){    return 'Data Complete';}return 'Data Incomplete';}if(this.st != undefined && this.sta != undefined && this.eq != undefined){check(this.st, this.sta, this.eq);}"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Data Complete": {},
+          "Data Incomplete": {}
+        },
+        "enum": [
+          "Data Complete",
+          "Data Incomplete"
+        ]
+      },
+      "sit": {
+        "title": "Site Status",
+        "type": "string",
+        "description": "string_list",
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "visibility": "INVISIBLE"
+        },
+        "localisationMap": {},
+        "enumListLocalisationMap": {
+          "Active": {},
+          "In-Active": {}
+        },
+        "enum": [
+          "Active",
+          "In-Active"
+        ]
+      },
+      "case": {
+        "title": "Tower ID Copy",
+        "type": "string",
+        "description": "textfield",
+        "predicates": [
+          {
+            "action": "COPY",
+            "actionConfig": {
+              "field": "t"
+            }
+          }
+        ],
+        "accessMatrix": {
+          "mandatory": false,
+          "readOnly": false,
+          "viewModeVisibility": "INVISIBLE",
+          "visibility": "INVISIBLE"
+        }
+      }
+    },
+    "required": [
+      "t"
+    ],
+    "searchableKeys": [
+      "t"
+    ],
+    "caseIdentifierKey": "t",
+    "masterId": "9ad8accb-ec3a-4d9e-a5b3-81fd112fd9f4",
+    "masterName": "BSNL Tower Master",
+    "masterType": "FORM",
+    "order": [
+      "m",
+      "t",
+      "p",
+      "s",
+      "c",
+      "d",
+      "v",
+      "vi",
+      "pl",
+      "pla",
+      "plan",
+      "l",
+      "lo",
+      "plann",
+      "planne",
+      "planned",
+      "plannede",
+      "plannedeq",
+      "plannedequ",
+      "plannedc",
+      "to",
+      "dis",
+      "dist",
+      "bsn",
+      "ci",
+      "land",
+      "lantype",
+      "source",
+      "st",
+      "civ",
+      "tow",
+      "tower",
+      "towe",
+      "sta",
+      "towere",
+      "e",
+      "an",
+      "a",
+      "aia",
+      "b",
+      "back",
+      "aiback",
+      "ba",
+      "bat",
+      "aibat",
+      "elp",
+      "el",
+      "aiel",
+      "ens",
+      "en",
+      "aien",
+      "enos",
+      "eno",
+      "aieno",
+      "rms",
+      "r",
+      "air",
+      "smpp",
+      "sm",
+      "aism",
+      "eq",
+      "equ",
+      "si",
+      "ac",
+      "towerc",
+      "datastatus",
+      "sit",
+      "case"
+    ],
+    "populateMasterDataInServer": true,
+    "enableViewModeWebLayout": false,
+    "enableWebLayout": false
+  },
+  "adminOnly": true,
+  "isPublic": false,
+  "task": false,
+  "master": true,
+  "linkableOnly": false,
+  "disableDelete": true,
+  "updatable": false,
+  "chatDisabled": false,
+  "statuses": [
+    "Tower Monitoring Initiated",
+    "Assigned to District SPOC",
+    "Tower Details Updated",
+    "Tower Progress Updated"
+  ],
+  "createdOn": 1724496581189,
+  "createdBy": "bd8dcba3-90f1-4013-8335-d01a2f821972",
+  "createdByName": "Admin",
+  "createdByPhone": "+919910992650",
+  "updatedOn": 1780398914690,
+  "workflowId": "46e3ecb9-4d1b-46b5-82ba-4d0c8a347331",
+  "webhookConfigs": [
+    {
+      "name": "MASTER",
+      "config": "{}"
+    }
+  ],
+  "templateId": "ca4026b0-5e28-11f0-ba04-0b7a7c787a50",
+  "assignable": false,
+  "hidden": false,
+  "formIsParent": true,
+  "formIsChild": false,
+  "alarmIds": [],
+  "primaryKeyConstraints": [
+    {
+      "key": "t",
+      "conflictResolutionStrategy": "FAIL",
+      "source": "SINGLE",
+      "scopeType": "FORM",
+      "ids": [
+        "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202"
+      ]
+    },
+    {
+      "key": "t",
+      "conflictResolutionStrategy": "FAIL",
+      "source": "BULK",
+      "scopeType": "FORM",
+      "ids": [
+        "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202"
+      ]
+    }
+  ],
+  "childSchemaIdentifiers": [
+    {
+      "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+      "formSchemaId": "6b8dafcf-3602-436a-b90a-7962d7c4f9d6"
+    },
+    {
+      "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+      "formSchemaId": "43b79ed2-f2ea-46f0-8d9d-9c59d09d9cc6"
+    },
+    {
+      "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+      "formSchemaId": "67be25ae-b2b9-46d3-8cb9-a0a740459554"
+    },
+    {
+      "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+      "formSchemaId": "638f5902-8a67-4ded-8df1-5af04c8cfa82"
+    },
+    {
+      "groupId": "4235b190-34ea-4844-97d2-9af914100ebb",
+      "formSchemaId": "c2eb3d0c-4e32-4e1f-80e6-528fa94c524b"
+    }
+  ],
+  "formSetting": {
+    "formBubbleSetting": {
+      "statusPreviewConfiguration": {
+        "Tower Monitoring Initiated": {
+          "fontColor": "#9c27b0",
+          "backgroundColor": "#f5e9f7"
+        },
+        "Assigned to District SPOC": {
+          "fontColor": "#b76c2d",
+          "backgroundColor": "#f7f0ea"
+        },
+        "Tower Details Updated": {
+          "fontColor": "#008080",
+          "backgroundColor": "#e5f2f2"
+        }
+      }
+    },
+    "formAnswerTableConfiguration": {
+      "visibleColumnKeys": [
+        "_$status",
+        "t",
+        "p",
+        "s",
+        "c",
+        "d",
+        "v",
+        "vi",
+        "pl",
+        "pla",
+        "plan",
+        "planne",
+        "plann",
+        "planned",
+        "plannede",
+        "plannedeq",
+        "plannedequ",
+        "plannedc",
+        "to",
+        "dis",
+        "dist",
+        "bsn",
+        "ci",
+        "land",
+        "lantype",
+        "st",
+        "tow",
+        "tower",
+        "towe",
+        "sta",
+        "e",
+        "a",
+        "ba",
+        "bat",
+        "el",
+        "en",
+        "eno",
+        "r",
+        "sm",
+        "eq",
+        "civ",
+        "towere",
+        "equ",
+        "m"
+      ]
+    },
+    "pdfDownloadConfiguration": {
+      "multipleAnswersInSinglePageAllowed": false,
+      "answerCountInSinglePdfPage": 0,
+      "relatedAnswerConfigurationForPdf": [
+        {
+          "answerSearchDto": {
+            "order": [
+              {
+                "key": "createdOn",
+                "direction": "ASC"
+              }
+            ],
+            "searchQueries": [
+              {
+                "resourceReference": {
+                  "formId": "67be25ae-b2b9-46d3-8cb9-a0a740459554",
+                  "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                  "bucket": "DEFAULT",
+                  "formAnswerIdentifier": {
+                    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                    "formSchemaId": "67be25ae-b2b9-46d3-8cb9-a0a740459554"
+                  }
+                },
+                "searchQuery": {
+                  "searchQueries": [
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "groupId",
+                      "value": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3"
+                    },
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "formId",
+                      "value": "67be25ae-b2b9-46d3-8cb9-a0a740459554"
+                    },
+                    {
+                      "type": "FormAnswerDictionary",
+                      "operator": "EQUALS",
+                      "key": "case",
+                      "value": "t"
+                    }
+                  ],
+                  "type": "FormAnswer",
+                  "operator": "AND"
+                }
+              }
+            ]
+          },
+          "namespace": "civil",
+          "matchingKey": "case"
+        },
+        {
+          "answerSearchDto": {
+            "order": [
+              {
+                "key": "createdOn",
+                "direction": "ASC"
+              }
+            ],
+            "searchQueries": [
+              {
+                "resourceReference": {
+                  "formId": "43b79ed2-f2ea-46f0-8d9d-9c59d09d9cc6",
+                  "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                  "bucket": "DEFAULT",
+                  "formAnswerIdentifier": {
+                    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                    "formSchemaId": "43b79ed2-f2ea-46f0-8d9d-9c59d09d9cc6"
+                  }
+                },
+                "searchQuery": {
+                  "searchQueries": [
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "groupId",
+                      "value": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3"
+                    },
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "formId",
+                      "value": "43b79ed2-f2ea-46f0-8d9d-9c59d09d9cc6"
+                    },
+                    {
+                      "type": "FormAnswerDictionary",
+                      "operator": "EQUALS",
+                      "key": "case",
+                      "value": "t"
+                    }
+                  ],
+                  "type": "FormAnswer",
+                  "operator": "AND"
+                }
+              }
+            ]
+          },
+          "namespace": "tower",
+          "matchingKey": "case"
+        },
+        {
+          "answerSearchDto": {
+            "order": [
+              {
+                "key": "createdOn",
+                "direction": "ASC"
+              }
+            ],
+            "searchQueries": [
+              {
+                "resourceReference": {
+                  "formId": "6b8dafcf-3602-436a-b90a-7962d7c4f9d6",
+                  "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                  "bucket": "DEFAULT",
+                  "formAnswerIdentifier": {
+                    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                    "formSchemaId": "6b8dafcf-3602-436a-b90a-7962d7c4f9d6"
+                  }
+                },
+                "searchQuery": {
+                  "searchQueries": [
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "groupId",
+                      "value": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3"
+                    },
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "formId",
+                      "value": "6b8dafcf-3602-436a-b90a-7962d7c4f9d6"
+                    },
+                    {
+                      "type": "FormAnswerDictionary",
+                      "operator": "EQUALS",
+                      "key": "case",
+                      "value": "t"
+                    }
+                  ],
+                  "type": "FormAnswer",
+                  "operator": "AND"
+                }
+              }
+            ]
+          },
+          "namespace": "equipment",
+          "matchingKey": "case"
+        },
+        {
+          "answerSearchDto": {
+            "order": [
+              {
+                "key": "createdOn",
+                "direction": "ASC"
+              }
+            ],
+            "searchQueries": [
+              {
+                "resourceReference": {
+                  "formId": "638f5902-8a67-4ded-8df1-5af04c8cfa82",
+                  "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                  "bucket": "DEFAULT",
+                  "formAnswerIdentifier": {
+                    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                    "formSchemaId": "638f5902-8a67-4ded-8df1-5af04c8cfa82"
+                  }
+                },
+                "searchQuery": {
+                  "searchQueries": [
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "groupId",
+                      "value": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3"
+                    },
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "formId",
+                      "value": "638f5902-8a67-4ded-8df1-5af04c8cfa82"
+                    },
+                    {
+                      "type": "FormAnswerDictionary",
+                      "operator": "EQUALS",
+                      "key": "case",
+                      "value": "t"
+                    }
+                  ],
+                  "type": "FormAnswer",
+                  "operator": "AND"
+                }
+              }
+            ]
+          },
+          "namespace": "schedule",
+          "matchingKey": "case"
+        },
+        {
+          "answerSearchDto": {
+            "order": [
+              {
+                "key": "createdOn",
+                "direction": "ASC"
+              }
+            ],
+            "searchQueries": [
+              {
+                "resourceReference": {
+                  "formId": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202",
+                  "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                  "bucket": "DEFAULT",
+                  "formAnswerIdentifier": {
+                    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                    "formSchemaId": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202"
+                  }
+                },
+                "searchQuery": {
+                  "searchQueries": [
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "groupId",
+                      "value": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3"
+                    },
+                    {
+                      "type": "FormAnswer",
+                      "operator": "EQUALS",
+                      "key": "formId",
+                      "value": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202"
+                    },
+                    {
+                      "type": "FormAnswerDictionary",
+                      "operator": "EQUALS",
+                      "key": "case",
+                      "value": "t"
+                    }
+                  ],
+                  "type": "FormAnswer",
+                  "operator": "AND"
+                }
+              }
+            ]
+          },
+          "namespace": "monitoring",
+          "matchingKey": "case"
+        }
+      ]
+    },
+    "excelDownloadConfiguration": {
+      "fetchPageSize": 20000
+    },
+    "generateAnswerOnServer": true,
+    "answerGenerationDetailStep": [
+      {
+        "executionType": "EXECUTE_PREDICATE"
+      }
+    ],
+    "maxSelectedConditionalAssignees": 20,
+    "renderLayoutConfigOnWeb": false,
+    "convertJsonToFilterStringCondition": false,
+    "storeLocalisedValues": false,
+    "relatedLinksButtonConfiguration": {
+      "buttonConfig": {
+        "text": "Data Submission Details"
+      }
+    }
+  },
+  "localisationMap": {},
+  "localisationMapForStatuses": {
+    "Tower Monitoring Initiated": {},
+    "Assigned to District SPOC": {},
+    "Tower Details Updated": {},
+    "Tower Progress Updated": {}
+  },
+  "lookupIds": [],
+  "versionId": "54393a90-5e74-11f1-b55b-e32a6c1fc61f",
+  "versionNumber": "1"
+}
