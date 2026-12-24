@@ -1,0 +1,1129 @@
+{
+    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+    "formId": "638f5902-8a67-4ded-8df1-5af04c8cfa82",
+    "companyId": "702baffb-b900-4297-b1a3-a704c8fbed84",
+    "name": "Schedule Visit Form",
+    "schema": {
+        "title": "Schedule Visit Form",
+        "type": "object",
+        "description": "form",
+        "properties": {
+            "stat": {
+                "title": "State Profile Driven",
+                "type": "string",
+                "description": "textfield",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "INVISIBLE"
+                },
+                "userProfileDriven": true,
+                "userProfileKey": "sta",
+                "companyMasterId": "702baffb-b900-4297-b1a3-a704c8fbed84"
+            },
+            "toweri": {
+                "title": "Tower ID",
+                "type": "string",
+                "description": "string_list",
+                "masterId": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202",
+                "masterName": "Monitoring Form",
+                "columnName": "Tower ID",
+                "columnKey": "t",
+                "masterType": "FORM",
+                "predicates": [
+                    {
+                        "action": "OPTION_FILTER",
+                        "actionConfig": {
+                            "field": "distr"
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": true,
+                    "readOnly": false,
+                    "visibility": "VISIBLE"
+                },
+                "enum": []
+            },
+            "u": {
+                "title": "User Details",
+                "type": "object",
+                "description": "section",
+                "properties": {
+                    "di": {
+                        "title": "District",
+                        "type": "string",
+                        "description": "string_list",
+                        "masterId": "29c7011c-d8db-4cf0-b7a4-9b683f8b66d1",
+                        "masterName": "User District Mapping",
+                        "columnName": "District",
+                        "columnKey": "d",
+                        "masterType": "FORM",
+                        "predicates": [
+                            {
+                                "action": "OPTION_FILTER",
+                                "actionConfig": {
+                                    "field": "u.states",
+                                    "fields": [
+                                        "u.visc",
+                                        "u.states"
+                                    ],
+                                    "optionFilterForMultipleKeys": true
+                                }
+                            }
+                        ],
+                        "accessMatrix": {
+                            "mandatory": false,
+                            "readOnly": false,
+                            "visibility": "VISIBLE"
+                        },
+                        "enum": []
+                    },
+                    "vis": {
+                        "title": "Visited Scheduled By",
+                        "type": "string",
+                        "description": "textfield",
+                        "accessMatrix": {
+                            "mandatory": false,
+                            "readOnly": true,
+                            "visibility": "VISIBLE"
+                        },
+                        "userProfileDriven": true,
+                        "userProfileKey": "name",
+                        "companyMasterId": "702baffb-b900-4297-b1a3-a704c8fbed84"
+                    },
+                    "visp": {
+                        "title": "Visited Scheduled By Phone",
+                        "type": "string",
+                        "description": "textfield",
+                        "accessMatrix": {
+                            "mandatory": false,
+                            "readOnly": true,
+                            "visibility": "VISIBLE"
+                        },
+                        "userProfileDriven": true,
+                        "userProfileKey": "phone",
+                        "companyMasterId": "702baffb-b900-4297-b1a3-a704c8fbed84"
+                    },
+                    "visc": {
+                        "title": "Visited Scheduled By Copy",
+                        "type": "string",
+                        "description": "string_list",
+                        "masterId": "29c7011c-d8db-4cf0-b7a4-9b683f8b66d1",
+                        "masterName": "User District Mapping",
+                        "columnName": "Phone Number",
+                        "columnKey": "p",
+                        "masterType": "FORM",
+                        "predicates": [
+                            {
+                                "action": "COPY",
+                                "actionConfig": {
+                                    "field": "u.visp"
+                                }
+                            }
+                        ],
+                        "accessMatrix": {
+                            "mandatory": false,
+                            "readOnly": true,
+                            "visibility": "INVISIBLE"
+                        },
+                        "enum": []
+                    },
+                    "states": {
+                        "title": "State Section",
+                        "type": "string",
+                        "description": "string_list",
+                        "masterId": "29c7011c-d8db-4cf0-b7a4-9b683f8b66d1",
+                        "masterName": "User District Mapping",
+                        "columnName": "State",
+                        "columnKey": "s",
+                        "masterType": "FORM",
+                        "predicates": [
+                            {
+                                "action": "OPTION_FILTER",
+                                "actionConfig": {
+                                    "field": "u.visc"
+                                }
+                            }
+                        ],
+                        "accessMatrix": {
+                            "mandatory": false,
+                            "readOnly": false,
+                            "visibility": "VISIBLE"
+                        },
+                        "enum": []
+                    },
+                    "ph": {
+                        "title": "Phone Number",
+                        "type": "string",
+                        "description": "phone",
+                        "accessMatrix": {
+                            "mandatory": false,
+                            "readOnly": true,
+                            "visibility": "VISIBLE"
+                        },
+                        "userProfileDriven": true,
+                        "userProfileKey": "phone",
+                        "companyMasterId": "702baffb-b900-4297-b1a3-a704c8fbed84"
+                    },
+                    "de": {
+                        "title": "Designation",
+                        "type": "string",
+                        "description": "textfield",
+                        "accessMatrix": {
+                            "mandatory": false,
+                            "readOnly": true,
+                            "visibility": "VISIBLE"
+                        },
+                        "userProfileDriven": true,
+                        "userProfileKey": "designation",
+                        "companyMasterId": "702baffb-b900-4297-b1a3-a704c8fbed84"
+                    }
+                },
+                "required": [],
+                "searchableKeys": [],
+                "masterId": "29c7011c-d8db-4cf0-b7a4-9b683f8b66d1",
+                "masterName": "User District Mapping",
+                "masterType": "FORM",
+                "order": [
+                    "vis",
+                    "visp",
+                    "visc",
+                    "states",
+                    "ph",
+                    "de",
+                    "di"
+                ],
+                "accessMatrix": {
+                    "readOnly": false,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "distr": {
+                "title": "District invisi",
+                "type": "string",
+                "description": "string_list",
+                "masterId": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202",
+                "masterName": "Monitoring Form",
+                "columnName": "District",
+                "columnKey": "d",
+                "masterType": "FORM",
+                "predicates": [
+                    {
+                        "action": "COPY",
+                        "actionConfig": {
+                            "field": "u.di"
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "INVISIBLE"
+                },
+                "enum": []
+            },
+            "case": {
+                "title": "Tower Id ",
+                "type": "string",
+                "description": "textfield",
+                "hint": "Select Case for Form",
+                "columnName": "Tower ID",
+                "columnKey": "t",
+                "predicates": [
+                    {
+                        "action": "COPY",
+                        "actionConfig": {
+                            "field": "toweri"
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": true,
+                    "readOnly": true,
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "p": {
+                "title": "Project Name",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Project Name",
+                "columnKey": "p",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "s": {
+                "title": "State",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "State",
+                "columnKey": "s",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "c": {
+                "title": "Circle",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Circle",
+                "columnKey": "c",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "d": {
+                "title": "District",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "District Name",
+                "columnKey": "d",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "v": {
+                "title": "Village Code",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Village Code",
+                "columnKey": "v",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "vi": {
+                "title": "Village",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Village",
+                "columnKey": "vi",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "long": {
+                "title": "Longitude",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Longitude",
+                "columnKey": "lo",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "lat": {
+                "title": "Latitude",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Latitude",
+                "columnKey": "l",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "pl": {
+                "title": "Planned Tower Height",
+                "type": "number",
+                "description": "number",
+                "columnName": "Planned Tower Height",
+                "columnKey": "pl",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "pla": {
+                "title": "Planned Start Date",
+                "type": "number",
+                "description": "timestamp",
+                "columnName": "Planned Start Date",
+                "columnKey": "pla",
+                "dateOnly": true,
+                "format": "dd-MM-yyyy",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "plan": {
+                "title": "Planned End Date",
+                "type": "number",
+                "description": "timestamp",
+                "columnName": "Planned End Date",
+                "columnKey": "plan",
+                "dateOnly": true,
+                "format": "dd-MM-yyyy",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "select": {
+                "title": "Select Form to be filled",
+                "type": "string",
+                "description": "string_list",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                },
+                "localisationMap": {},
+                "enumListLocalisationMap": {
+                    "Civil Work Form": {},
+                    "Equipments Installation": {},
+                    "Tower Erection": {}
+                },
+                "enum": [
+                    "Civil Work Form",
+                    "Tower Erection",
+                    "Equipments Installation"
+                ]
+            },
+            "ci": {
+                "title": "Civil Work Progress",
+                "type": "string",
+                "description": "textfield",
+                "validateAgainstMasters": true,
+                "masterCombinationKeys": [
+                    "t",
+                    "e",
+                    "toweri"
+                ],
+                "columnName": "Status of Civil Work",
+                "columnKey": "st",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "VISIBLE"
+                }
+            },
+            "t": {
+                "title": "Tower Erection Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Status of Tower Construction Completion",
+                "columnKey": "sta",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "VISIBLE"
+                }
+            },
+            "e": {
+                "title": "Equipment Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Equipments Installation Status",
+                "columnKey": "eq",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "VISIBLE"
+                }
+            },
+            "i": {
+                "title": "I, hereby declare that I am authorized and have the rights to visit the tower site as requested. I will conduct the visit to assess the progress and provide updates on the construction and development of the tower. I understand that my observations and updates will contribute to the ongoing monitoring and evaluation of the project.",
+                "type": "string",
+                "description": "string_list",
+                "layout": "radio",
+                "predicates": [
+                    {
+                        "condition": "! ( this.ci =='Plinth Constructed' && this.t == 'Completed' && this.e == 'Completed' )",
+                        "action": "VALIDATE",
+                        "actionConfig": {
+                            "errorMessage": "The visit cannot be scheduled as the Tower Construction Process has been completed."
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": true,
+                    "readOnly": false,
+                    "visibility": "VISIBLE"
+                },
+                "localisationMap": {},
+                "enumListLocalisationMap": {
+                    "No": {},
+                    "Yes": {}
+                },
+                "enum": [
+                    "Yes",
+                    "No"
+                ]
+            },
+            "visi": {
+                "title": "Visit Scheduled On",
+                "type": "number",
+                "description": "timestamp",
+                "dateOnly": true,
+                "systemTime": true,
+                "format": "dd-MM-yyyy",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "a": {
+                "title": "Antenna for eNodeB Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Antenna for eNodeB Installation Status",
+                "columnKey": "a",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "aia": {
+                "title": "AI result of Antenna for eNodeB Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "AI result of Antenna for eNodeB Installation Status",
+                "columnKey": "aia",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "aa": {
+                "title": "Backhaul Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Backhaul Installation Status",
+                "columnKey": "back",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "aiback": {
+                "title": "AI result of Backhaul Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "AI result of Backhaul Installation Status",
+                "columnKey": "aiback",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "ab": {
+                "title": "Battery Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Battery Installation Status",
+                "columnKey": "bat",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "aibat": {
+                "title": "AI result of Battery Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "AI result of Battery Installation Status",
+                "columnKey": "aibat",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "ac": {
+                "title": "Electrical Power Connection Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Electrical Power Connection Status",
+                "columnKey": "el",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "aiel": {
+                "title": "AI result of Electrical Power Connection Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "AI result of Electrical Power Connection Status",
+                "columnKey": "aiel",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "ad": {
+                "title": "Engine Alternator Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Engine Alternator Installation Status",
+                "columnKey": "en",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "aien": {
+                "title": "AI result of Engine Alternator Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "AI result of Engine Alternator Installation Status",
+                "columnKey": "aien",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "ae": {
+                "title": "eNodeB Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "eNodeB Installation Status",
+                "columnKey": "eno",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "aieno": {
+                "title": "AI result of eNodeB Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "AI result of eNodeB Installation Status",
+                "columnKey": "aieno",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "af": {
+                "title": "Renewable Energy Source Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Renewable Energy Source  Installation Status",
+                "columnKey": "r",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "air": {
+                "title": "AI result of Renewable Energy Source  Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "AI result of Renewable Energy Source  Installation Status",
+                "columnKey": "air",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "ag": {
+                "title": "SMPS Power Plant Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "SMPS Power Plant Installation Status",
+                "columnKey": "sm",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "aism": {
+                "title": "AI result of ASMPS Power Plant Installation Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "AI result of ASMPS Power Plant Installation Status",
+                "columnKey": "aism",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "an": {
+                "title": "Antenna for eNodeB Delivery Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Antenna for eNodeB Delivery Status",
+                "columnKey": "an",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "b": {
+                "title": "Backhaul Delivery Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Backhaul Delivery Status",
+                "columnKey": "b",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "ba": {
+                "title": "Battery Delivery Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Battery Delivery Status",
+                "columnKey": "ba",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "el": {
+                "title": "Electrical Power Material Delivery Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Electrical Power Material Delivery Status",
+                "columnKey": "elp",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "en": {
+                "title": "Engine Alternator Delivery Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Engine Alternator Delivery Status",
+                "columnKey": "ens",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "eno": {
+                "title": "eNodeB Delivery Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "eNodeB Delivery Status",
+                "columnKey": "enos",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "r": {
+                "title": "Renewable Energy Material Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Renewable Energy Material Status",
+                "columnKey": "rms",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "sm": {
+                "title": "SMPS Power Plant Material Delivery Status",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "SMPS Power Plant Material Delivery Status",
+                "columnKey": "smpp",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "viewModeVisibility": "INVISIBLE",
+                    "visibility": "INVISIBLE"
+                }
+            }
+        },
+        "required": [
+            "case",
+            "toweri"
+        ],
+        "searchableKeys": [
+            "t"
+        ],
+        "masterId": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202",
+        "enableOnlineSearchableMaster": true,
+        "masterName": "Monitoring Form",
+        "masterType": "FORM",
+        "order": [
+            "stat",
+            "visi",
+            "u",
+            "distr",
+            "toweri",
+            "case",
+            "p",
+            "s",
+            "c",
+            "d",
+            "v",
+            "vi",
+            "lat",
+            "long",
+            "pl",
+            "pla",
+            "plan",
+            "select",
+            "i",
+            "ci",
+            "t",
+            "a",
+            "aia",
+            "an",
+            "b",
+            "aiback",
+            "aa",
+            "ba",
+            "aibat",
+            "ab",
+            "el",
+            "aiel",
+            "ac",
+            "en",
+            "aien",
+            "ad",
+            "eno",
+            "aieno",
+            "ae",
+            "r",
+            "air",
+            "af",
+            "sm",
+            "aism",
+            "ag",
+            "e"
+        ],
+        "remoteValidations": [
+            {
+                "validationType": "FILTER_BASED_ABSENCE",
+                "validationFailureAction": "FAIL",
+                "dataSource": "FORM",
+                "successMessage": "Remote Validation Successful :)",
+                "failureMessage": "One Civil form is already present under 'Civil Work Visit Scheduled' .Please complete or remove the existing form before creating a new one.",
+                "remoteAnswerValidationConfig": {
+                    "key": "this.case",
+                    "searchDto": {
+                        "order": [
+                            {
+                                "key": "createdOn",
+                                "direction": "ASC"
+                            }
+                        ],
+                        "searchQueries": [
+                            {
+                                "resourceReference": {
+                                    "formId": "67be25ae-b2b9-46d3-8cb9-a0a740459554",
+                                    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                                    "bucket": "DEFAULT",
+                                    "formAnswerIdentifier": {
+                                        "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                                        "formSchemaId": "67be25ae-b2b9-46d3-8cb9-a0a740459554"
+                                    }
+                                },
+                                "searchQuery": {
+                                    "searchQueries": [
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "EQUALS",
+                                            "key": "groupId",
+                                            "value": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3"
+                                        },
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "EQUALS",
+                                            "key": "formId",
+                                            "value": "67be25ae-b2b9-46d3-8cb9-a0a740459554"
+                                        },
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "IN",
+                                            "key": "status",
+                                            "stringValues": [
+                                                "Civil Work Visit Scheduled"
+                                            ]
+                                        },
+                                        {
+                                            "type": "FormAnswerDictionary",
+                                            "operator": "EQUALS",
+                                            "key": "case",
+                                            "value": "this.case"
+                                        }
+                                    ],
+                                    "type": "FormAnswer",
+                                    "operator": "AND"
+                                }
+                            }
+                        ]
+                    },
+                    "keysToBePopulated": [
+                        "case"
+                    ]
+                }
+            },
+            {
+                "validationType": "FILTER_BASED_ABSENCE",
+                "validationFailureAction": "FAIL",
+                "dataSource": "FORM",
+                "successMessage": "Remote Validation Successful :)",
+                "failureMessage": "One Tower form is already present under 'Tower Erection Visit Scheduled' .Please complete or remove the existing form before creating a new one.",
+                "remoteAnswerValidationConfig": {
+                    "key": "this.case",
+                    "searchDto": {
+                        "order": [
+                            {
+                                "key": "createdOn",
+                                "direction": "ASC"
+                            }
+                        ],
+                        "searchQueries": [
+                            {
+                                "resourceReference": {
+                                    "formId": "43b79ed2-f2ea-46f0-8d9d-9c59d09d9cc6",
+                                    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                                    "bucket": "DEFAULT",
+                                    "formAnswerIdentifier": {
+                                        "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                                        "formSchemaId": "43b79ed2-f2ea-46f0-8d9d-9c59d09d9cc6"
+                                    }
+                                },
+                                "searchQuery": {
+                                    "searchQueries": [
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "EQUALS",
+                                            "key": "groupId",
+                                            "value": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3"
+                                        },
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "EQUALS",
+                                            "key": "formId",
+                                            "value": "43b79ed2-f2ea-46f0-8d9d-9c59d09d9cc6"
+                                        },
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "IN",
+                                            "key": "status",
+                                            "stringValues": [
+                                                "Tower Erection Visit Scheduled"
+                                            ]
+                                        },
+                                        {
+                                            "type": "FormAnswerDictionary",
+                                            "operator": "EQUALS",
+                                            "key": "case",
+                                            "value": "this.case"
+                                        }
+                                    ],
+                                    "type": "FormAnswer",
+                                    "operator": "AND"
+                                }
+                            }
+                        ]
+                    },
+                    "keysToBePopulated": [
+                        "case"
+                    ]
+                }
+            },
+            {
+                "validationType": "FILTER_BASED_ABSENCE",
+                "validationFailureAction": "FAIL",
+                "dataSource": "FORM",
+                "successMessage": "Remote Validation Successful :)",
+                "failureMessage": "One Equipment form is already present under 'Equipment Installation Visit Scheduled' .Please complete or remove the existing form before creating a new one.",
+                "remoteAnswerValidationConfig": {
+                    "key": "this.case",
+                    "searchDto": {
+                        "order": [
+                            {
+                                "key": "createdOn",
+                                "direction": "ASC"
+                            }
+                        ],
+                        "searchQueries": [
+                            {
+                                "resourceReference": {
+                                    "formId": "6b8dafcf-3602-436a-b90a-7962d7c4f9d6",
+                                    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                                    "bucket": "DEFAULT",
+                                    "formAnswerIdentifier": {
+                                        "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                                        "formSchemaId": "6b8dafcf-3602-436a-b90a-7962d7c4f9d6"
+                                    }
+                                },
+                                "searchQuery": {
+                                    "searchQueries": [
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "EQUALS",
+                                            "key": "groupId",
+                                            "value": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3"
+                                        },
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "EQUALS",
+                                            "key": "formId",
+                                            "value": "6b8dafcf-3602-436a-b90a-7962d7c4f9d6"
+                                        },
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "IN",
+                                            "key": "status",
+                                            "stringValues": [
+                                                "Equipment Installation Visit Scheduled"
+                                            ]
+                                        },
+                                        {
+                                            "type": "FormAnswerDictionary",
+                                            "operator": "EQUALS",
+                                            "key": "case",
+                                            "value": "this.case"
+                                        }
+                                    ],
+                                    "type": "FormAnswer",
+                                    "operator": "AND"
+                                }
+                            }
+                        ]
+                    },
+                    "keysToBePopulated": [
+                        "case"
+                    ]
+                }
+            }
+        ],
+        "enableViewModeWebLayout": false,
+        "enableWebLayout": false
+    },
+    "adminOnly": false,
+    "isPublic": false,
+    "task": false,
+    "master": false,
+    "linkableOnly": false,
+    "disableDelete": true,
+    "updatable": false,
+    "chatDisabled": false,
+    "statuses": [
+        "Visit Scheduled"
+    ],
+    "createdOn": 1724496707195,
+    "createdBy": "bd8dcba3-90f1-4013-8335-d01a2f821972",
+    "createdByName": "Admin",
+    "createdByPhone": "+919910992650",
+    "updatedOn": 1787028188932,
+    "workflowId": "39083d10-6e23-4c20-be51-7098e42e6e0d",
+    "assignable": false,
+    "hidden": false,
+    "formIsParent": false,
+    "formIsChild": true,
+    "alarmIds": [],
+    "parentSchemaIdentifier": {
+        "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+        "formSchemaId": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202",
+        "formName": "Monitoring Form"
+    },
+    "formSetting": {
+        "formAnswerTableConfiguration": {
+            "visibleColumnKeys": [
+                "_$status",
+                "u",
+                "case",
+                "p",
+                "s",
+                "c",
+                "d",
+                "vi",
+                "pl",
+                "pla",
+                "plan",
+                "ci",
+                "t",
+                "e",
+                "i",
+                "visi"
+            ],
+            "disableDownloadSubmissions": false,
+            "disableBulkUploadSubmissions": true
+        },
+        "maxSelectedConditionalAssignees": 100,
+        "renderLayoutConfigOnWeb": false,
+        "convertJsonToFilterStringCondition": false,
+        "storeLocalisedValues": false
+    },
+    "localisationMap": {},
+    "localisationMapForStatuses": {
+        "Visit Scheduled": {}
+    },
+    "lookupIds": [],
+    "versionId": "4f906450-9abf-11f1-9e5e-0bb0c6d20ce2",
+    "versionNumber": "2"
+}
