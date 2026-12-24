@@ -1,0 +1,1078 @@
+{
+    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+    "formId": "43b79ed2-f2ea-46f0-8d9d-9c59d09d9cc6",
+    "companyId": "702baffb-b900-4297-b1a3-a704c8fbed84",
+    "name": "Tower Erection",
+    "schema": {
+        "title": "Tower Erection",
+        "type": "object",
+        "description": "form",
+        "properties": {
+            "p": {
+                "title": "Project Name",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Project Name",
+                "columnKey": "p",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "s": {
+                "title": "State",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "State",
+                "columnKey": "s",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "c": {
+                "title": "Circle",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Circle",
+                "columnKey": "c",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "d": {
+                "title": "District",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "District Name",
+                "columnKey": "d",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "v": {
+                "title": "Village Code",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Village Code",
+                "columnKey": "v",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "vi": {
+                "title": "Village",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Village",
+                "columnKey": "vi",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "pl": {
+                "title": "Planned Tower Height",
+                "type": "number",
+                "description": "number",
+                "columnName": "Planned Tower Height",
+                "columnKey": "pl",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "pla": {
+                "title": "Planned Start Date",
+                "type": "number",
+                "description": "timestamp",
+                "columnName": "Planned Start Date",
+                "columnKey": "pla",
+                "dateOnly": true,
+                "format": "dd-MM-yyyy",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "plan": {
+                "title": "Planned End Date",
+                "type": "number",
+                "description": "timestamp",
+                "columnName": "Planned End Date",
+                "columnKey": "plan",
+                "dateOnly": true,
+                "format": "dd-MM-yyyy",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "l": {
+                "title": "Master Latitude",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Final Latitude",
+                "columnKey": "final",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "lo": {
+                "title": "Master Longitude",
+                "type": "string",
+                "description": "textfield",
+                "columnName": "Final Longitude",
+                "columnKey": "fina",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "planned": {
+                "title": "Planned Erection Start Date",
+                "type": "number",
+                "description": "timestamp",
+                "columnName": "Planned Erection Start Date",
+                "columnKey": "planned",
+                "dateOnly": true,
+                "format": "dd-MM-yyyy",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "plannede": {
+                "title": "Planned Erection End Date",
+                "type": "number",
+                "description": "timestamp",
+                "columnName": "Planned Erection End Date",
+                "columnKey": "plannede",
+                "dateOnly": true,
+                "format": "dd-MM-yyyy",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "case": {
+                "title": "Tower ID",
+                "type": "string",
+                "description": "textfield",
+                "hint": "Select Case for Form",
+                "columnName": "Tower ID",
+                "columnKey": "t"
+            },
+            "t": {
+                "title": "Tower Erection",
+                "type": "string",
+                "description": "label",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "reft": {
+                "title": "Reference Image for Tower",
+                "type": "object",
+                "description": "multimedia",
+                "properties": {
+                    "thumbnail": {
+                        "type": "string"
+                    },
+                    "size": {
+                        "type": "number"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "caption": {
+                        "type": "string"
+                    },
+                    "contentType": {
+                        "type": "string"
+                    },
+                    "url": {
+                        "type": "string"
+                    }
+                },
+                "predicates": [
+                    {
+                        "condition": "(this.sta !== undefined && this.sta !== null && (this.sta.indexOf(\"In Progress\") !== -1))",
+                        "predicateObj": {
+                            "id": "e5e1b616-eead-9753-ead2-b4db4595db38",
+                            "type": "group",
+                            "children1": {
+                                "ab8abaab-4567-489a-bcde-f19121bba65a": {
+                                    "type": "rule",
+                                    "properties": {
+                                        "field": "this.sta",
+                                        "operator": "multiselect_any_in",
+                                        "value": [
+                                            [
+                                                "In Progress"
+                                            ]
+                                        ],
+                                        "valueSrc": [
+                                            "value"
+                                        ],
+                                        "valueError": [
+                                            null
+                                        ],
+                                        "valueType": [
+                                            "multiselect"
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        "action": "APPLY_ACCESS_MATRIX",
+                        "actionConfig": {
+                            "accessMatrix": {
+                                "mandatory": false,
+                                "readOnly": true,
+                                "visibility": "VISIBLE"
+                            }
+                        }
+                    },
+                    {
+                        "condition": "(this.sta !== undefined && this.sta !== null && (this.sta.indexOf(\"Completed\") !== -1))",
+                        "predicateObj": {
+                            "id": "0a314fbf-f5c7-0b5c-1a90-05d48843553b",
+                            "type": "group",
+                            "children1": {
+                                "abb9bbba-89ab-4cde-b012-319121bf0a32": {
+                                    "type": "rule",
+                                    "properties": {
+                                        "field": "this.sta",
+                                        "operator": "multiselect_any_in",
+                                        "value": [
+                                            [
+                                                "Completed"
+                                            ]
+                                        ],
+                                        "valueSrc": [
+                                            "value"
+                                        ],
+                                        "valueError": [
+                                            null
+                                        ],
+                                        "valueType": [
+                                            "multiselect"
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        "action": "APPLY_ACCESS_MATRIX",
+                        "actionConfig": {
+                            "accessMatrix": {
+                                "mandatory": false,
+                                "readOnly": true,
+                                "visibility": "VISIBLE"
+                            }
+                        }
+                    }
+                ],
+                "multimediaType": "image",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "INVISIBLE",
+                    "answer": {
+                        "url": "https://emulyankan.usof.gov.in/mpi/media/1f2ca1bb-5189-4819-ad29-4fbff4cdd44d/43f4190c-afbe-4ae7-9b21-079e33c7be0e.jpeg",
+                        "name": "Tower Image.jpeg",
+                        "contentType": "image/jpeg",
+                        "size": 68632,
+                        "longitude": 0,
+                        "latitude": 0,
+                        "clientTimestamp": 1754987743492,
+                        "mediaMetaData": {}
+                    }
+                }
+            },
+            "hei": {
+                "title": "Image of Tower",
+                "type": "object",
+                "description": "object_dimension",
+                "properties": {
+                    "originalImage": {
+                        "title": "Image of Tower",
+                        "type": "object",
+                        "description": "multimedia",
+                        "hint": "Please take an image as the referred image, otherwise AI will not approve",
+                        "multimediaType": "image",
+                        "disableFilepicker": true,
+                        "enableGeoTagging": true,
+                        "multimediaConfig": {
+                            "disableCropping": true
+                        },
+                        "accessMatrix": {
+                            "mandatory": true
+                        },
+                        "locationMandatory": true,
+                        "viewModeConfiguration": {
+                            "fieldContainerConfiguration": {
+                                "backgroundConfiguration": {
+                                    "borderRadius": {
+                                        "topLeftRadius": 10,
+                                        "topRightRadius": 10
+                                    },
+                                    "color": "#FFFFFF"
+                                }
+                            },
+                            "titleConfiguration": {}
+                        },
+                        "fillModeConfiguration": {
+                            "fieldContainerConfiguration": {
+                                "backgroundConfiguration": {
+                                    "borderRadius": {
+                                        "topLeftRadius": 10,
+                                        "topRightRadius": 10
+                                    },
+                                    "color": "#FFFFFF"
+                                }
+                            },
+                            "titleConfiguration": {}
+                        },
+                        "cameraHint": "This is an object dimension image",
+                        "embedImageMetadata": true,
+                        "mediaInfoMetaDataFields": [
+                            "case"
+                        ]
+                    },
+                    "transformedImage": {
+                        "title": "AI Analysed Image",
+                        "type": "object",
+                        "description": "multimedia",
+                        "multimediaType": "image",
+                        "disableFilepicker": false,
+                        "accessMatrix": {
+                            "viewModeVisibility": "INVISIBLE",
+                            "visibility": "INVISIBLE"
+                        },
+                        "viewModeConfiguration": {
+                            "hideMenuIcon": true,
+                            "titleConfiguration": {
+                                "textConfiguration": {
+                                    "fontConfiguration": {
+                                        "fontWeight": "regular",
+                                        "fontColor": "#404b69"
+                                    }
+                                }
+                            }
+                        },
+                        "mediaInfoMetaDataFields": [
+                            "case"
+                        ]
+                    },
+                    "dimensionValue": {
+                        "title": "AI Tower Height Identification (%)",
+                        "type": "string",
+                        "description": "textfield",
+                        "accessMatrix": {
+                            "readOnly": true
+                        },
+                        "placeholder": "to be auto-filled by Ai",
+                        "viewModeConfiguration": {
+                            "hideMenuIcon": true,
+                            "titleConfiguration": {
+                                "textConfiguration": {
+                                    "fontConfiguration": {
+                                        "fontWeight": "regular",
+                                        "fontColor": "#404b69"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "layout": "expanded",
+                "validationMessage": "Validation Failed",
+                "order": [
+                    "originalImage",
+                    "transformedImage",
+                    "dimensionValue"
+                ],
+                "predicates": [
+                    {
+                        "condition": "(this.sta !== undefined && this.sta !== null && (this.sta.indexOf(\"In Progress\") !== -1))",
+                        "predicateObj": {
+                            "id": "e5e1b616-eead-9753-ead2-b4db4595db38",
+                            "type": "group",
+                            "children1": {
+                                "ab8abaab-4567-489a-bcde-f19121bba65a": {
+                                    "type": "rule",
+                                    "properties": {
+                                        "field": "this.sta",
+                                        "operator": "multiselect_any_in",
+                                        "value": [
+                                            [
+                                                "In Progress"
+                                            ]
+                                        ],
+                                        "valueSrc": [
+                                            "value"
+                                        ],
+                                        "valueError": [
+                                            null
+                                        ],
+                                        "valueType": [
+                                            "multiselect"
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        "action": "APPLY_ACCESS_MATRIX",
+                        "actionConfig": {
+                            "accessMatrix": {
+                                "mandatory": false,
+                                "readOnly": false,
+                                "visibility": "VISIBLE"
+                            }
+                        }
+                    },
+                    {
+                        "condition": "(this.sta !== undefined && this.sta !== null && (this.sta.indexOf(\"Completed\") !== -1))",
+                        "predicateObj": {
+                            "id": "0a314fbf-f5c7-0b5c-1a90-05d48843553b",
+                            "type": "group",
+                            "children1": {
+                                "abb9bbba-89ab-4cde-b012-319121bf0a32": {
+                                    "type": "rule",
+                                    "properties": {
+                                        "field": "this.sta",
+                                        "operator": "multiselect_any_in",
+                                        "value": [
+                                            [
+                                                "Completed"
+                                            ]
+                                        ],
+                                        "valueSrc": [
+                                            "value"
+                                        ],
+                                        "valueError": [
+                                            null
+                                        ],
+                                        "valueType": [
+                                            "multiselect"
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        "action": "APPLY_ACCESS_MATRIX",
+                        "actionConfig": {
+                            "accessMatrix": {
+                                "mandatory": false,
+                                "readOnly": false,
+                                "visibility": "VISIBLE"
+                            }
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "visibility": "INVISIBLE"
+                },
+                "formDisplayConfiguration": {
+                    "fieldContainerConfiguration": {
+                        "backgroundConfiguration": {
+                            "borderThickness": 0.5,
+                            "borderColor": "#939CB3",
+                            "borderRadius": {
+                                "radius": 5
+                            },
+                            "color": "#ffffff"
+                        },
+                        "spacing": {
+                            "left": 15,
+                            "top": 10,
+                            "right": 15
+                        }
+                    }
+                },
+                "imageObjectDetectionConfigs": [
+                    {
+                        "objectName": "mobile_tower",
+                        "validationConstraints": {
+                            "isPresent": true
+                        }
+                    }
+                ],
+                "bypassValidationIfInvalid": true
+            },
+            "progress": {
+                "title": "AI Tower Completion Progress %",
+                "type": "number",
+                "description": "number",
+                "predicates": [
+                    {
+                        "action": "CALC",
+                        "actionConfig": {
+                            "formula": "if (this.hei != undefined && this.hei.dimensionValue != undefined) {this.progress =Number(this.hei.dimensionValue)} else {this.progress =0}"
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "sta": {
+                "title": "Status of Tower Construction Completion",
+                "type": "string",
+                "description": "string_list",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "visibility": "VISIBLE"
+                },
+                "localisationMap": {},
+                "enumListLocalisationMap": {
+                    "Completed": {},
+                    "In Progress": {},
+                    "Not Started": {}
+                },
+                "enum": [
+                    "Completed",
+                    "Not Started",
+                    "In Progress"
+                ]
+            },
+            "vis": {
+                "title": "Visit Incharge Name",
+                "type": "string",
+                "description": "textfield",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "si": {
+                "title": "Site Location",
+                "type": "object",
+                "description": "location",
+                "predicates": [
+                    {
+                        "condition": "this.hei != undefined && this.hei != null && this.hei != \"NULL\" && (this.si == undefined || this.si == null || this.si == \"NULL\")",
+                        "action": "APPLY_ACCESS_MATRIX",
+                        "actionConfig": {
+                            "accessMatrix": {
+                                "mandatory": false,
+                                "readOnly": false,
+                                "visibility": "VISIBLE"
+                            }
+                        }
+                    },
+                    {
+                        "condition": "this.hei != undefined && this.hei != null && this.hei != \"NULL\" && this.si != undefined && this.si != null && this.si != \"NULL\"",
+                        "action": "APPLY_ACCESS_MATRIX",
+                        "actionConfig": {
+                            "accessMatrix": {
+                                "mandatory": false,
+                                "readOnly": true,
+                                "visibility": "VISIBLE"
+                            }
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "GONE"
+                }
+            },
+            "cur": {
+                "title": "Current Latitude",
+                "type": "number",
+                "description": "number",
+                "predicates": [
+                    {
+                        "action": "CALC",
+                        "actionConfig": {
+                            "formula": "var count=0 ; if ( this.si !=undefined ) {count= this.si.lonlat [1] ; } else {count=0 ; } this.cur =count.toFixed (5) ;",
+                            "optionFilterForMultipleKeys": false
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "curr": {
+                "title": "Current Longitude",
+                "type": "number",
+                "description": "number",
+                "predicates": [
+                    {
+                        "action": "CALC",
+                        "actionConfig": {
+                            "formula": "var count=0; if(this.si!=undefined) {count=this.si.lonlat[0];} else {count=0;} this.curr=count.toFixed(5);",
+                            "optionFilterForMultipleKeys": false
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "di": {
+                "title": "Difference in Metres",
+                "type": "number",
+                "description": "number",
+                "predicates": [
+                    {
+                        "action": "CALC",
+                        "actionConfig": {
+                            "formula": "function distance(lat1,lon1,lat2,lon2){if(lat1==undefined || lon1==undefined){return 0;}else{var radlat1=(Math.PI*lat1)/ 180;var radlat2=(Math.PI*lat2)/ 180;var theta=lon1-lon2;var radtheta=(Math.PI*theta)/ 180;var dist=Math.sin(radlat1)*Math.sin(radlat2)+Math.cos(radlat1)*Math.cos(radlat2)*Math.cos(radtheta);if(dist>1){dist=1;} dist=Math.acos(dist);dist=(dist*180)/ Math.PI;dist=Math.round(dist*60*1.1515*1609.344);return dist;}} if (this.l !== undefined && this.lo !== undefined && this.si !== undefined) {distance(this.l,this.lo,this.si.lonlat[1],this.si.lonlat[0]);}else{0;}",
+                            "optionFilterForMultipleKeys": false
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "visi": {
+                "title": "Visit Incharge Phone Number",
+                "type": "string",
+                "description": "phone",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "visit": {
+                "title": "Visit Incharge Designation",
+                "type": "string",
+                "description": "textfield",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "VISIBLE"
+                }
+            },
+            "to": {
+                "title": "Tower Erection Completion Date",
+                "type": "number",
+                "description": "timestamp",
+                "predicates": [
+                    {
+                        "condition": "(this.sta !== undefined && this.sta !== null && (this.sta.indexOf(\"Completed\") !== -1))",
+                        "predicateObj": {
+                            "id": "6499423c-6838-e178-485e-f80f60a9a638",
+                            "type": "group",
+                            "children1": {
+                                "98b89bb8-0123-4456-b89a-b191a4f889c6": {
+                                    "type": "rule",
+                                    "properties": {
+                                        "field": "this.sta",
+                                        "operator": "multiselect_any_in",
+                                        "value": [
+                                            [
+                                                "Completed"
+                                            ]
+                                        ],
+                                        "valueSrc": [
+                                            "value"
+                                        ],
+                                        "valueError": [
+                                            null
+                                        ],
+                                        "valueType": [
+                                            "multiselect"
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        "action": "APPLY_ACCESS_MATRIX",
+                        "actionConfig": {
+                            "accessMatrix": {
+                                "mandatory": false,
+                                "readOnly": true,
+                                "visibility": "VISIBLE"
+                            }
+                        }
+                    }
+                ],
+                "dateOnly": true,
+                "systemTime": true,
+                "format": "dd-MM-yyyy",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "f": {
+                "title": "Form Name",
+                "type": "string",
+                "description": "textfield",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": true,
+                    "visibility": "INVISIBLE",
+                    "answer": "Tower Erection"
+                }
+            },
+            "ai": {
+                "title": "AI Based Status",
+                "type": "string",
+                "description": "textfield",
+                "predicates": [
+                    {
+                        "action": "CALC",
+                        "actionConfig": {
+                            "formula": "if ( this.hei != undefined && this.hei.dimensionValue != undefined && this.hei.dimensionValue == 100 ) { 'AI Approved' ; } else if ( this.hei != undefined && this.hei.dimensionValue != undefined && this.hei.dimensionValue > 0 ) { 'In Progress' ; } else if ( this.hei != undefined && this.hei.dimensionValue != undefined && this.hei.dimensionValue == 0 ) { 'AI Rejected' ; } else {'Data Awaited' ; }"
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "aiv": {
+                "title": "AI Analysed Date & Time",
+                "type": "string",
+                "description": "textfield",
+                "predicates": [
+                    {
+                        "action": "CALC",
+                        "actionConfig": {
+                            "formula": "if (this.hei != undefined && this.hei.originalImage != undefined && this.hei.originalImage.clientTimestamp != undefined) { var Date = Java.type(\"java.util.Date\"), TimeZone = Java.type(\"java.util.TimeZone\"), SimpleDateFormat = Java.type(\"java.text.SimpleDateFormat\"), formatter = new SimpleDateFormat(\"dd MMM yyyy hh:mm:ss a\"); formatter.setTimeZone(TimeZone.getTimeZone(\"Asia/Kolkata\")); formatter.format(new Date(this.hei.originalImage.clientTimestamp)); } else { 'No Data Found'; }"
+                        }
+                    }
+                ],
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "visibility": "INVISIBLE"
+                }
+            },
+            "datastatus": {
+                "title": "Data Status",
+                "type": "string",
+                "description": "string_list",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "visibility": "INVISIBLE",
+                    "answer": "Data Incomplete"
+                },
+                "localisationMap": {},
+                "enumListLocalisationMap": {
+                    "Data Complete": {},
+                    "Data Incomplete": {}
+                },
+                "enum": [
+                    "Data Complete",
+                    "Data Incomplete"
+                ]
+            },
+            "sit": {
+                "title": "Site Status",
+                "type": "string",
+                "description": "string_list",
+                "accessMatrix": {
+                    "mandatory": false,
+                    "readOnly": false,
+                    "visibility": "INVISIBLE",
+                    "answer": "Active"
+                },
+                "localisationMap": {},
+                "enumListLocalisationMap": {
+                    "Active": {},
+                    "In-Active": {}
+                },
+                "enum": [
+                    "Active",
+                    "In-Active"
+                ]
+            }
+        },
+        "required": [
+            "case"
+        ],
+        "searchableKeys": [
+            "t"
+        ],
+        "masterId": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202",
+        "masterName": "Monitoring Form",
+        "masterType": "FORM",
+        "order": [
+            "aiv",
+            "progress",
+            "ai",
+            "vis",
+            "visi",
+            "visit",
+            "case",
+            "p",
+            "s",
+            "c",
+            "d",
+            "v",
+            "vi",
+            "pl",
+            "pla",
+            "plan",
+            "l",
+            "lo",
+            "planned",
+            "plannede",
+            "si",
+            "cur",
+            "curr",
+            "di",
+            "t",
+            "to",
+            "reft",
+            "hei",
+            "sta",
+            "f",
+            "datastatus",
+            "sit"
+        ],
+        "previewFields": [
+            "case",
+            "s",
+            "d",
+            "c",
+            "vi"
+        ],
+        "remoteValidations": [
+            {
+                "validationType": "FILTER_BASED_PRESENCE",
+                "validationFailureAction": "FAIL",
+                "dataSource": "FORM",
+                "successMessage": "Remote Validation Successful :)",
+                "failureMessage": "Please submit 'Civil' form first",
+                "remoteAnswerValidationConfig": {
+                    "key": "this.case",
+                    "searchDto": {
+                        "order": [
+                            {
+                                "key": "createdOn",
+                                "direction": "ASC"
+                            }
+                        ],
+                        "searchQueries": [
+                            {
+                                "resourceReference": {
+                                    "formId": "67be25ae-b2b9-46d3-8cb9-a0a740459554",
+                                    "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                                    "bucket": "DEFAULT",
+                                    "formAnswerIdentifier": {
+                                        "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+                                        "formSchemaId": "67be25ae-b2b9-46d3-8cb9-a0a740459554"
+                                    }
+                                },
+                                "searchQuery": {
+                                    "searchQueries": [
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "EQUALS",
+                                            "key": "groupId",
+                                            "value": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3"
+                                        },
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "EQUALS",
+                                            "key": "formId",
+                                            "value": "67be25ae-b2b9-46d3-8cb9-a0a740459554"
+                                        },
+                                        {
+                                            "type": "FormAnswer",
+                                            "operator": "IN",
+                                            "key": "status",
+                                            "stringValues": [
+                                                "Civil Work Visit Completed"
+                                            ]
+                                        },
+                                        {
+                                            "type": "FormAnswerDictionary",
+                                            "operator": "EQUALS",
+                                            "key": "case",
+                                            "value": "this.case"
+                                        }
+                                    ],
+                                    "type": "FormAnswer",
+                                    "operator": "AND"
+                                }
+                            }
+                        ]
+                    },
+                    "keysToBePopulated": [
+                        "case"
+                    ],
+                    "fetchUsingPrivilegedAccess": true
+                },
+                "condition": "this._$status=='Tower Erection Visit Scheduled'"
+            }
+        ],
+        "enableViewModeWebLayout": false,
+        "enableWebLayout": false
+    },
+    "adminOnly": true,
+    "isPublic": false,
+    "task": false,
+    "master": false,
+    "linkableOnly": false,
+    "disableDelete": true,
+    "updatable": false,
+    "chatDisabled": false,
+    "statuses": [
+        "Tower Erection Visit Scheduled",
+        "Tower Erection Visit Completed",
+        "Tower Erection Visit Expired",
+        "Tower Erection Visit Cancelled",
+        "Visit Completed- Tower Work Pending",
+        "Approved By District Head",
+        "Rejected By District Head",
+        "Visit Completed - AI Rejected"
+    ],
+    "createdOn": 1724496636198,
+    "createdBy": "bd8dcba3-90f1-4013-8335-d01a2f821972",
+    "createdByName": "Admin",
+    "createdByPhone": "+919910992650",
+    "updatedOn": 1795080652368,
+    "workflowId": "7e693496-9cbb-4e7c-886e-3f08320cecbf",
+    "assignable": false,
+    "hidden": false,
+    "formIsParent": false,
+    "formIsChild": true,
+    "alarmIds": [],
+    "parentSchemaIdentifier": {
+        "groupId": "2ade3e7c-8461-40ba-a898-2e1e0675c2d3",
+        "formSchemaId": "e92c4a2e-b2e1-45d8-8bc0-2fb66bd68202",
+        "formName": "Monitoring Form"
+    },
+    "formSetting": {
+        "formBubbleSetting": {
+            "previewFieldConfigs": [
+                {
+                    "key": "case",
+                    "fontSize": "Regular",
+                    "fontColor": "#404b69",
+                    "showTitle": true
+                }
+            ],
+            "hideComments": false,
+            "statusPreviewConfiguration": {
+                "Tower Erection Visit Scheduled": {
+                    "fontColor": "#b76c2d",
+                    "backgroundColor": "#f7f0ea"
+                },
+                "Tower Erection Visit Completed": {
+                    "fontColor": "#8870C9",
+                    "backgroundColor": "#f3f0f9"
+                },
+                "Tower Erection Visit Expired": {
+                    "fontColor": "#ea4c89",
+                    "backgroundColor": "#fcedf3"
+                },
+                "Tower Erection Visit Cancelled": {
+                    "fontColor": "#ff696f",
+                    "backgroundColor": "#fff0f0"
+                },
+                "Approved By District Head": {
+                    "fontColor": "#008000",
+                    "backgroundColor": "#fff0f0"
+                },
+                "Rejected By District Head": {
+                    "fontColor": "#e91e63",
+                    "backgroundColor": "#fce8ef"
+                }
+            }
+        },
+        "formAnswerTableConfiguration": {
+            "visibleColumnKeys": [
+                "_$status",
+                "ai",
+                "aiv",
+                "p",
+                "s",
+                "visitc",
+                "to",
+                "visit",
+                "si",
+                "visi",
+                "vis",
+                "sta",
+                "hei",
+                "t",
+                "case",
+                "plannede",
+                "planned",
+                "lo",
+                "l",
+                "plan",
+                "pla",
+                "pl",
+                "vi",
+                "c",
+                "d",
+                "v"
+            ],
+            "disableBulkUploadSubmissions": true,
+            "customTitlesForMetaFields": {
+                "status": "Visit Status",
+                "media": "Multimedia Attachments"
+            }
+        },
+        "excelDownloadConfiguration": {
+            "fetchPageSize": 30000
+        },
+        "maxSelectedConditionalAssignees": 100,
+        "renderLayoutConfigOnWeb": false,
+        "convertJsonToFilterStringCondition": false,
+        "storeLocalisedValues": false
+    },
+    "localisationMap": {},
+    "localisationMapForStatuses": {
+        "Tower Erection Visit Scheduled": {},
+        "Tower Erection Visit Completed": {},
+        "Tower Erection Visit Expired": {},
+        "Tower Erection Visit Cancelled": {},
+        "Visit Completed- Tower Work Pending": {},
+        "Approved By District Head": {},
+        "Rejected By District Head": {},
+        "Visit Completed - AI Rejected": {}
+    },
+    "lookupIds": [],
+    "versionId": "e9c7fc10-e3fb-11f1-b327-b95a70a83364",
+    "versionNumber": "5"
+}
